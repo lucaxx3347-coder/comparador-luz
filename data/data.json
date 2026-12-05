@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-04T21:45+00:00",
+ "generado": "2026-12-05T21:39+00:00",
  "pvpc": {
   "dias": [
    {
@@ -241,53 +241,62 @@
     "max": 0.2585,
     "max_h": 18,
     "fuente": "REData (Red Eléctrica)"
+   },
+   {
+    "d": "2026-12-06",
+    "avg": 0.2117,
+    "min": 0.1599,
+    "min_h": 12,
+    "max": 0.2618,
+    "max_h": 19,
+    "fuente": "REData (Red Eléctrica)"
    }
   ]
  },
  "comprobaciones": {
   "Repsol": {
    "estado": "cambio",
-   "fecha": "2026-12-04T21:44+00:00"
+   "fecha": "2026-12-05T21:38+00:00"
   },
   "Gana Energía": {
    "estado": "cambio",
-   "fecha": "2026-12-04T21:44+00:00"
+   "fecha": "2026-12-05T21:38+00:00"
   },
   "Iberdrola": {
    "estado": "cambio",
-   "fecha": "2026-12-04T21:44+00:00"
+   "fecha": "2026-12-05T21:38+00:00"
   },
   "Endesa": {
    "estado": "cambio",
-   "fecha": "2026-12-04T21:44+00:00"
+   "fecha": "2026-12-05T21:38+00:00"
   },
   "Naturgy": {
    "estado": "cambio",
-   "fecha": "2026-12-04T21:44+00:00"
+   "fecha": "2026-12-05T21:38+00:00"
   },
   "Holaluz": {
    "estado": "ok",
-   "fecha": "2026-12-04T21:44+00:00"
+   "fecha": "2026-12-05T21:38+00:00"
   },
   "Octopus Energy": {
    "estado": "cambio",
-   "fecha": "2026-12-04T21:44+00:00"
+   "fecha": "2026-12-05T21:38+00:00"
   },
   "TotalEnergies": {
    "estado": "ok",
-   "fecha": "2026-12-04T21:44+00:00"
+   "fecha": "2026-12-05T21:38+00:00"
   },
   "Plenitude": {
    "estado": "cambio",
-   "fecha": "2026-12-04T21:44+00:00"
+   "fecha": "2026-12-05T21:38+00:00"
   },
   "Som Energia": {
    "estado": "error",
-   "fecha": "2026-12-04T21:44+00:00"
+   "fecha": "2026-12-05T21:38+00:00"
   },
   "Iner Energía": {
    "estado": "cambio",
-   "fecha": "2026-12-04T21:44+00:00"
+   "fecha": "2026-12-05T21:38+00:00"
   }
  },
  "companias": [
